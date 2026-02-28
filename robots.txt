@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Arahkan robot ke lokasi sitemap Anda
+Sitemap: https://gtatogel-vip.github.io/gtatogel/sitemap.xml
